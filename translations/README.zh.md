@@ -1,6 +1,6 @@
 # image-optimize
 
-[English](../README.md) | 简体中文
+[English](../README.md) · 中文
 
 把 Figma 等工具导出的 SVG / PNG 整理成任何渲染引擎都画得对的形态，尤其是 iOS asset catalog 用的 CoreSVG。作为 [Claude Code](https://claude.com/claude-code) skill 安装后，agent 会在素材进项目时自动调用；`svg_optimize.py` 也可以脱离 agent 当命令行工具单独用。
 

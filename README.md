@@ -1,6 +1,6 @@
 # image-optimize
 
-English | [简体中文](translations/README.zh.md)
+English · [中文](translations/README.zh.md)
 
 Turns SVG and PNG assets exported from Figma and similar tools into a form every renderer draws correctly, above all CoreSVG, the engine behind iOS asset catalogs. Installed as a [Claude Code](https://claude.com/claude-code) skill, the agent runs it whenever an asset lands in a project; `svg_optimize.py` also works on its own as a command-line tool.
 
